@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mensagens Diretas</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#ffffff",
+                        "background-dark": "#101622",
+                        "surface-light": "#f6f6f8",
+                        "surface-dark": "#1a2230",
+                    },
+                    fontFamily: {
+                        "display": ["Spline Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-filled {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Hide scrollbar for Chrome, Safari and Opera */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        /* Hide scrollbar for IE, Edge and Firefox */
+        .no-scrollbar {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white font-display overflow-hidden selection:bg-primary selection:text-white">
+<div class="relative flex h-full min-h-screen w-full flex-col max-w-md mx-auto border-x border-gray-100 dark:border-gray-800 shadow-2xl">
+<!-- Header -->
+<header class="flex items-center justify-between px-4 py-3 bg-background-light dark:bg-background-dark sticky top-0 z-10">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-2xl cursor-pointer md:hidden">arrow_back</span>
+<h2 class="text-xl font-bold tracking-tight">Mensagens Diretas</h2>
+</div>
+<button class="flex items-center justify-center size-10 rounded-full hover:bg-surface-light dark:hover:bg-surface-dark transition-colors text-primary">
+<span class="material-symbols-outlined" style="font-size: 24px;">edit_square</span>
+</button>
+</header>
+<!-- Search Bar -->
+<div class="px-4 pb-2">
+<div class="relative group">
+<div class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none">
+<span class="material-symbols-outlined text-gray-400 dark:text-gray-500">search</span>
+</div>
+<input class="block w-full p-2.5 pl-10 text-sm bg-surface-light dark:bg-surface-dark border-none rounded-lg text-slate-900 dark:text-white placeholder-gray-500 focus:ring-2 focus:ring-primary focus:outline-none transition-all" placeholder="Pesquisar" type="text"/>
+</div>
+</div>
+<!-- Main Content Area -->
+<main class="flex-1 overflow-y-auto no-scrollbar pb-20">
+<!-- Active Users / Stories Carousel -->
+<div class="py-4 pl-4">
+<div class="flex gap-4 overflow-x-auto no-scrollbar pr-4">
+<!-- My Story / Add Note -->
+<div class="flex flex-col items-center gap-1 min-w-[72px]">
+<div class="relative">
+<div class="size-[72px] rounded-full p-[2px] border-2 border-dashed border-gray-300 dark:border-gray-600">
+<div class="size-full bg-cover bg-center rounded-full" data-alt="User profile picture looking at camera smiling" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB-M-tMmAGurjRcD-qZaLMCpzKL7jB-5ue_s1l4_BR6o43fodRBICNucnmgYzyLHX52BVUtdbiOVYVXatAqNwZE-hcnTnXXDisIvC9noFipuRmossrlkgeGInm_wlIUXf5dwsUO9DeEYynEfpkAfk5rBkOpqCab900UF-Z7ZvqNnmt0uWvGfNk-L8ttFW-hDiZqbOxAuFJVS7WTjjbuqax9GLG31sHYviI9kE4p1WRWGVPyR6XG3fgSvK-dCtcS2QOjUBk1eSpfvEmf");'></div>
+</div>
+<div class="absolute bottom-0 right-0 bg-surface-light dark:bg-surface-dark rounded-full p-1">
+<div class="size-4 bg-gray-300 dark:bg-gray-600 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-[10px] font-bold text-gray-600 dark:text-gray-300">add</span>
+</div>
+</div>
+</div>
+<span class="text-xs text-gray-500 dark:text-gray-400 font-medium">Sua nota</span>
+</div>
+<!-- User 1 -->
+<div class="flex flex-col items-center gap-1 min-w-[72px]">
+<div class="relative">
+<div class="size-[72px] rounded-full p-[2px] bg-gradient-to-tr from-yellow-400 to-primary">
+<div class="size-full bg-surface-light dark:bg-background-dark rounded-full p-[2px]">
+<div class="size-full bg-cover bg-center rounded-full" data-alt="Portrait of a young woman with glasses" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCy0aXgeUKfo0FNbYe-6uH7aqVk6luWmSEDojBoXkm3yyfM_Jq_IcuIy-brd354oslBQVzhjKQlbnfK5lH3BX0YPAPHD2jqzTnHv0fhcKm35X9g8MDY_G9gWH7AyvnZr3NhurEzf7nyPURKLFbL0YzG5NcZnsU_7Sc3_piiAc52XJ02iZiTrSc5xe8G1HmG2ZmCezeP6ZV1VUI3Z0t-JCw3UsHy5aw2tMCT0rLiK5zDgR2mVUnZTJu2c70Vo3GFoABUma1RcG_gJKeV");'></div>
+</div>
+</div>
+<div class="absolute bottom-1 right-1 size-3 bg-green-500 border-2 border-white dark:border-background-dark rounded-full"></div>
+</div>
+<span class="text-xs text-slate-900 dark:text-gray-200 font-medium">Ana</span>
+</div>
+<!-- User 2 -->
+<div class="flex flex-col items-center gap-1 min-w-[72px]">
+<div class="relative">
+<div class="size-[72px] rounded-full p-[2px] border-2 border-gray-200 dark:border-gray-700">
+<div class="size-full bg-cover bg-center rounded-full" data-alt="Man with beard in a suit" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC9mLDCWZ7c3Q7UDA3IH11DsWOgYhu-WXASWxuV5HQ3iH7hWbeGl7W5kClUq0tFzTwalJht7MX0g68ID9WtWiGwKY2M5KPVFo8P3lQhUx-F-pdIDNCM6_aWBFcw_1QwFgNU9tMydzaq5gmVP4lZDoUZpP0TPLUw8ppvkvR3eGA56x9CQy5eg3D2QagLm2Gv9q7n4KGYw63D1MiANrxecWS3RD-uUJP_CtPrsygYolE2mha9aN8jVmnaFGLwnq3fgAtBRAg2mIZw_rQ6");'></div>
+</div>
+<div class="absolute bottom-1 right-1 size-3 bg-green-500 border-2 border-white dark:border-background-dark rounded-full"></div>
+</div>
+<span class="text-xs text-slate-900 dark:text-gray-200 font-medium">Carlos</span>
+</div>
+<!-- User 3 -->
+<div class="flex flex-col items-center gap-1 min-w-[72px]">
+<div class="relative">
+<div class="size-[72px] rounded-full p-[2px] bg-gradient-to-tr from-yellow-400 to-primary">
+<div class="size-full bg-surface-light dark:bg-background-dark rounded-full p-[2px]">
+<div class="size-full bg-cover bg-center rounded-full" data-alt="Young man with curly hair" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDBO3PE4WOtfQ7UerZjQVzK3G8iuwTUboD43D_ElmzV22R7kauAZ_U3N7gTMA10xzq7OXayK0n4vifypwDhzlj5SOkzJHEz0voYnQTRE-OMabTXdRnTU2LkhgpOjTW9-WW75_DQYLEn5Lovl6YPxJkHO0846HYqqrq1SQe95hEPlF8yhoZLyn2_L2O-AvpdnV7WidoEkCIsSz2eyxZ8qKZx0STuxGXCbT3aSCCrAZczFWCASh09MwTyM4RKI9ukk70gAyPLYHmQ1a0O");'></div>
+</div>
+</div>
+</div>
+<span class="text-xs text-slate-900 dark:text-gray-200 font-medium">Pedro</span>
+</div>
+<!-- User 4 -->
+<div class="flex flex-col items-center gap-1 min-w-[72px]">
+<div class="relative">
+<div class="size-[72px] rounded-full p-[2px] border-2 border-gray-200 dark:border-gray-700">
+<div class="size-full bg-cover bg-center rounded-full" data-alt="Woman with short hair laughing" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCPl2t0vhyX5g6cwXt1N7cmZyTDw_VNOq5vmII7bE9cZFvfTczI0FaQ00o5W23-sQaZ-AVcpR6hZf0f4YODjth_7Y9Nuki-p7SJAEpeRdqs4Xrv1PpCsV6ctRBaA3f7EfFdqEluQRQ9H6APlU1GkInPY7r4n_5U_b_Z7SzP6jxXHKf0FxmSJWb96J0OI6RJORCIJ6fThbuztiAdm686EMqU792XPqDk1jm6CmtEWW6pn2cJarDkj990Ot5NDaI8v042eXN5yJOhb4iw");'></div>
+</div>
+<div class="absolute bottom-1 right-1 size-3 bg-green-500 border-2 border-white dark:border-background-dark rounded-full"></div>
+</div>
+<span class="text-xs text-slate-900 dark:text-gray-200 font-medium">Julia</span>
+</div>
+</div>
+</div>
+<!-- Messages List Label -->
+<div class="flex items-center justify-between px-4 py-2">
+<h3 class="text-base font-bold text-slate-900 dark:text-white">Mensagens</h3>
+<button class="text-sm font-medium text-primary hover:text-blue-600">Solicitações</button>
+</div>
+<!-- List Items -->
+<div class="flex flex-col">
+<!-- Chat 1: Unread -->
+<div class="flex items-center gap-3 px-4 py-3 hover:bg-surface-light dark:hover:bg-surface-dark cursor-pointer transition-colors active:scale-[0.99]">
+<div class="relative shrink-0">
+<div class="bg-center bg-no-repeat bg-cover rounded-full size-14" data-alt="Portrait of Ana Silva looking confident" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAZCMDp26fZLhtJTim43E13m_JI14DW9jhnnq898GAwOh6_6I-RiT45WoLG0rH-F1oTm5PX95dXwjhaQraevZVgmg48Hpu1yGGhAbpL10LU0Tvm44lCYvGeXAiLpYDCAoBytK-gZKu_Mhe9BhBtwEHs_N4bwjAqULhA6UQ5-12Gf86SCm4GZMxTygAGgf7rrLrPr30rgDHLzWbq8eCqUomleooQfTYfjIfceNeaE6fQcBfYaG6a_lP_kO14u8psKZjAWBixNZnF33L6");'></div>
+</div>
+<div class="flex flex-col justify-center flex-1 min-w-0">
+<div class="flex justify-between items-baseline">
+<p class="text-slate-900 dark:text-white text-base font-medium line-clamp-1">Ana Silva</p>
+</div>
+<div class="flex items-center gap-1">
+<p class="text-slate-900 dark:text-white text-sm font-bold line-clamp-1">Adorei a foto que você postou! 😍</p>
+<span class="text-gray-400 dark:text-gray-500 text-xs shrink-0">· 2m</span>
+</div>
+</div>
+<div class="shrink-0">
+<div class="size-2.5 rounded-full bg-primary"></div>
+</div>
+</div>
+<!-- Chat 2: Unread -->
+<div class="flex items-center gap-3 px-4 py-3 hover:bg-surface-light dark:hover:bg-surface-dark cursor-pointer transition-colors active:scale-[0.99]">
+<div class="relative shrink-0">
+<div class="bg-center bg-no-repeat bg-cover rounded-full size-14" data-alt="Portrait of Carlos Souza smiling" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDcmTK7oCEmEutQ7xl5TzgAnlsvNbe-AISk6biHqKSylhTBOxIb5lI_wNs5xBrIZvXfSZlPZEBKRS7vuOrt8dZDOkeovsalHFVz_9mFiZz9jCe6ZBiTeTnetWFmI-nxMKDPP4I-rTSJrRxLi7X8BUFr1cAa2LD9z_KbzgMiyWtsjFqUXeMRq0lbubWwI69eIq_UNVG0xduv4VH8_tsUy4JIHTsUQ3Y-JgheaUnqFrPt9NEEcMaHVg5Ilz2YoLl72-5mNsUyN76Sq7GD");'></div>
+</div>
+<div class="flex flex-col justify-center flex-1 min-w-0">
+<p class="text-slate-900 dark:text-white text-base font-medium line-clamp-1">Carlos Souza</p>
+<div class="flex items-center gap-1">
+<p class="text-slate-900 dark:text-white text-sm font-bold line-clamp-1">Enviou um reel</p>
+<span class="text-gray-400 dark:text-gray-500 text-xs shrink-0">· 15m</span>
+</div>
+</div>
+<div class="shrink-0">
+<div class="size-2.5 rounded-full bg-primary"></div>
+</div>
+</div>
+<!-- Chat 3: Read -->
+<div class="flex items-center gap-3 px-4 py-3 hover:bg-surface-light dark:hover:bg-surface-dark cursor-pointer transition-colors active:scale-[0.99]">
+<div class="relative shrink-0">
+<div class="bg-center bg-no-repeat bg-cover rounded-full size-14" data-alt="Portrait of Beatriz Costa outdoors" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC6EAJKNpxjdCvD4ouBoiLmabk2oOfPraO38bDXdgYmBE-3NdRhqX6vKOnAL8S79011Sb8973HrxeauFRxxQlKRK-Xgnxcfz6Zh_ZEBFz9RwMxcmO4qUE4mugFJpeKgAFOTg4g2eR-l47FVBHAgLCJGgQ8OvViUwQ8e2QtZkuDBFebFcFH5tdbwcWVBXBwxrZvgJJ67X1bXVeTm0KSp2QAwSR1ppgLv0jbLU1jphx_PSP2qbXm1YiJ0xNPJHLR3s541t2_PRJ5lheEm");'></div>
+</div>
+<div class="flex flex-col justify-center flex-1 min-w-0">
+<p class="text-slate-900 dark:text-white text-base font-medium line-clamp-1">Beatriz Costa</p>
+<div class="flex items-center gap-1">
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal line-clamp-1">Vamos marcar aquele café? ☕</p>
+<span class="text-gray-400 dark:text-gray-500 text-xs shrink-0">· 2h</span>
+</div>
+</div>
+<div class="shrink-0">
+<span class="material-symbols-outlined text-gray-400 text-[18px]">camera_alt</span>
+</div>
+</div>
+<!-- Chat 4: Read -->
+<div class="flex items-center gap-3 px-4 py-3 hover:bg-surface-light dark:hover:bg-surface-dark cursor-pointer transition-colors active:scale-[0.99]">
+<div class="relative shrink-0">
+<div class="bg-center bg-no-repeat bg-cover rounded-full size-14" data-alt="Portrait of Joao Pereira serious" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCFILBxOVSwP6K0evtYkMJzABQXl6BiVf1auhr-jUCsSXvXwl_YimBE4pVNk3wJwzy4dC6ImP3sNDIGbHpJgaoLfvhBrqrs2ZgDhOxFlQgS-fbRUeppsq2OWQKnHK47wlH2mt-aNaWs5FT8E3-qCeQHF403xE9cMbXuuOsKkVb47g_mnmUfnXceYvKH1LzNnUeWAPuwtNwfg-sj1HUxc4MjJyjSmYhWNZoRs5ThBJ9X4Ho3Ar8ZxBgF4yzY-Rc3oJacGNQGIGD4URoC");'></div>
+</div>
+<div class="flex flex-col justify-center flex-1 min-w-0">
+<p class="text-slate-900 dark:text-white text-base font-medium line-clamp-1">João Pereira</p>
+<div class="flex items-center gap-1">
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal line-clamp-1">Viu meu story?</p>
+<span class="text-gray-400 dark:text-gray-500 text-xs shrink-0">· 5h</span>
+</div>
+</div>
+</div>
+<!-- Chat 5: Read -->
+<div class="flex items-center gap-3 px-4 py-3 hover:bg-surface-light dark:hover:bg-surface-dark cursor-pointer transition-colors active:scale-[0.99]">
+<div class="relative shrink-0">
+<div class="bg-center bg-no-repeat bg-cover rounded-full size-14" data-alt="Portrait of Luiza Mendes in studio" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA3JljnaOLP2YlfflCj-l-9lMawqxOuE1T6vYXXugB9xiD0wC0a0L6bTsqPNZZGtQUyyJRSbjN7iRP4QbbEVrWuo8mA9U0rIhUlXJFwXjHza2GJbfzSD8uaABPDjJ-GbfBj-V5Ik0NQPf3nkA8ZYKeaVIvhqvPGI2UmmVdJDHyAnwShsMFLTqE9lutZNqXq7K_xyR2gI7bMhkyJQSM3vYbELd8imeoPvMB8v34s9I_2jpcm947vj0YuBA361Nd947FftxhD1InGioN3");'></div>
+</div>
+<div class="flex flex-col justify-center flex-1 min-w-0">
+<p class="text-slate-900 dark:text-white text-base font-medium line-clamp-1">Luiza Mendes</p>
+<div class="flex items-center gap-1">
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal line-clamp-1">Mencinou você no story.</p>
+<span class="text-gray-400 dark:text-gray-500 text-xs shrink-0">· Ontem</span>
+</div>
+</div>
+</div>
+<!-- Chat 6: Read -->
+<div class="flex items-center gap-3 px-4 py-3 hover:bg-surface-light dark:hover:bg-surface-dark cursor-pointer transition-colors active:scale-[0.99]">
+<div class="relative shrink-0">
+<div class="bg-center bg-no-repeat bg-cover rounded-full size-14" data-alt="Portrait of Marcos Lima smiling" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDYP-A8PDUzzhJFaKhQbPpxqucDMVrlTTcYS0efEdnltINT81B82w9vLGniu1rriKW27pt5JyLMrvrCRHmNY8gPZDDWnatVdff0ecFIl-BUuW7yremn0hBzESsxpWI9GxABPx5IguHLMF8N8SbzIXu1gShfnCe6iXC4mgDz6zdiN8W5nB60Y0FFvjJoqeRVM1zN95-rU3P6Mmp4V_Ew3ocU1GMzwbSuXWuo5yckTfMUdu4TqeCmJlaX9vV56x1hSktGE8glwiQA7K3D");'></div>
+</div>
+<div class="flex flex-col justify-center flex-1 min-w-0">
+<p class="text-slate-900 dark:text-white text-base font-medium line-clamp-1">Marcos Lima</p>
+<div class="flex items-center gap-1">
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal line-clamp-1">Curtindo suas fotos!</p>
+<span class="text-gray-400 dark:text-gray-500 text-xs shrink-0">· 2d</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation -->
+<nav class="fixed bottom-0 w-full max-w-md bg-background-light dark:bg-background-dark border-t border-gray-100 dark:border-gray-800 pb-safe">
+<div class="flex items-center justify-around h-16">
+<!-- Home -->
+<button class="flex flex-col items-center justify-center w-full h-full text-gray-500 dark:text-gray-400 hover:text-slate-900 dark:hover:text-white transition-colors group">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform">home</span>
+</button>
+<!-- Search -->
+<button class="flex flex-col items-center justify-center w-full h-full text-gray-500 dark:text-gray-400 hover:text-slate-900 dark:hover:text-white transition-colors group">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform">search</span>
+</button>
+<!-- Create Post -->
+<button class="flex flex-col items-center justify-center w-full h-full text-slate-900 dark:text-white hover:text-primary transition-colors group">
+<span class="material-symbols-outlined text-[32px] group-hover:scale-110 transition-transform">add_box</span>
+</button>
+<!-- Reels/Media -->
+<button class="flex flex-col items-center justify-center w-full h-full text-gray-500 dark:text-gray-400 hover:text-slate-900 dark:hover:text-white transition-colors group">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform">movie</span>
+</button>
+<!-- Profile/Messages (Active) -->
+<button class="flex flex-col items-center justify-center w-full h-full text-primary transition-colors group relative">
+<span class="material-symbols-filled group-hover:scale-110 transition-transform">chat_bubble</span>
+<!-- Optional unread badge on nav -->
+<span class="absolute top-4 right-6 flex size-2.5">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full size-2.5 bg-primary"></span>
+</span>
+</button>
+</div>
+<!-- iOS Home Indicator Placeholder -->
+<div class="h-5 w-full bg-background-light dark:bg-background-dark"></div>
+</nav>
+</div>
+</body></html>

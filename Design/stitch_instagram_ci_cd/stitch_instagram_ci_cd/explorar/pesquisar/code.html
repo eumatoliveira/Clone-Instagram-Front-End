@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Explorar/Pesquisar</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Spline Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        /* Hide scrollbar for Chrome, Safari and Opera */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        /* Hide scrollbar for IE, Edge and Firefox */
+        .no-scrollbar {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-[#111318] dark:text-white font-display antialiased overflow-x-hidden">
+<div class="relative flex h-full min-h-screen w-full flex-col pb-20 max-w-md mx-auto bg-white dark:bg-background-dark shadow-2xl overflow-hidden">
+<!-- Header / Search Section -->
+<div class="sticky top-0 z-20 bg-white/95 dark:bg-background-dark/95 backdrop-blur-sm pt-2">
+<!-- Search Bar -->
+<div class="px-4 py-2">
+<label class="flex flex-col w-full h-10">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full bg-[#f0f2f4] dark:bg-[#1e2532] transition-colors">
+<div class="text-[#616f89] dark:text-[#94a3b8] flex border-none items-center justify-center pl-3 rounded-l-lg border-r-0">
+<span class="material-symbols-outlined text-[20px]">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#111318] dark:text-white focus:outline-0 focus:ring-0 border-none bg-transparent focus:border-none h-full placeholder:text-[#616f89] dark:placeholder:text-[#64748b] px-2 rounded-l-none border-l-0 text-sm font-normal leading-normal" placeholder="Pesquisar contas ou tags" value=""/>
+</div>
+</label>
+</div>
+<!-- Chips / Categories -->
+<div class="flex gap-2 px-4 py-2 overflow-x-auto no-scrollbar w-full border-b border-[#f0f2f4] dark:border-[#1e2532]">
+<!-- Active Chip -->
+<button class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-primary pl-4 pr-4 transition-transform active:scale-95">
+<p class="text-white text-sm font-medium leading-normal">Para você</p>
+</button>
+<!-- Inactive Chips -->
+<button class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-white border border-[#e5e7eb] dark:border-[#2d3748] dark:bg-[#1e2532] pl-4 pr-4 transition-transform active:scale-95">
+<p class="text-[#111318] dark:text-gray-200 text-sm font-medium leading-normal whitespace-nowrap">Tendências</p>
+</button>
+<button class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-white border border-[#e5e7eb] dark:border-[#2d3748] dark:bg-[#1e2532] pl-4 pr-4 transition-transform active:scale-95">
+<p class="text-[#111318] dark:text-gray-200 text-sm font-medium leading-normal whitespace-nowrap">Fotografia</p>
+</button>
+<button class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-white border border-[#e5e7eb] dark:border-[#2d3748] dark:bg-[#1e2532] pl-4 pr-4 transition-transform active:scale-95">
+<p class="text-[#111318] dark:text-gray-200 text-sm font-medium leading-normal whitespace-nowrap">Viagens</p>
+</button>
+<button class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-white border border-[#e5e7eb] dark:border-[#2d3748] dark:bg-[#1e2532] pl-4 pr-4 transition-transform active:scale-95">
+<p class="text-[#111318] dark:text-gray-200 text-sm font-medium leading-normal whitespace-nowrap">Vídeo</p>
+</button>
+<button class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-white border border-[#e5e7eb] dark:border-[#2d3748] dark:bg-[#1e2532] pl-4 pr-4 transition-transform active:scale-95">
+<p class="text-[#111318] dark:text-gray-200 text-sm font-medium leading-normal whitespace-nowrap">Arquitetura</p>
+</button>
+</div>
+</div>
+<!-- Masonry Grid Content -->
+<div class="flex-1 overflow-y-auto w-full">
+<div class="grid grid-cols-3 gap-[2px] pb-4">
+<!-- Large Featured Item (Reel/Video) spans 2 rows, 1 col -->
+<div class="relative row-span-2 col-span-1 aspect-[1/2] group cursor-pointer overflow-hidden bg-gray-200 dark:bg-gray-800">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 group-hover:scale-105" data-alt="Vertical video of a mountain hiker" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA2adNJJj4U3aPFB45POSIZBJ3TVxL1U5JKzH7vo_5wnnhg9JT4X9xvr3y0Jwawei03PNEL0AygPOjhnqHa6Y9o92wugOJkbIFbeRPak68M1NrHY7LTwZq-yTsRUwZWB-7d5f6qdfjxiemW80jxPWGAoc2IKb8o379DPmrpBRsCAyzg2xAXQ4XHGStjlDjAxm0wYtPP9GM4607Y0yXTcOyGExz2Eg2e4b9L-g2Bc8DAIhnJ0yEA-vW0aniXOu6KJ1IowZDVfMoUaMhW");'></div>
+<div class="absolute top-2 right-2 bg-black/40 rounded-full p-1 backdrop-blur-sm">
+<span class="material-symbols-outlined text-white text-[16px] block">play_arrow</span>
+</div>
+</div>
+<!-- Square Item -->
+<div class="aspect-square bg-gray-200 dark:bg-gray-800 cursor-pointer overflow-hidden group">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 group-hover:scale-105" data-alt="Modern minimalist coffee cup on table" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCIUdNT9EMisuHQH5tBhKtJvWt4BbBrsk5zEQCnDXqvbpEZZfG5Ytr9633NclYS6ZA2E0cxlryJv4DoFfPrG_Rn9KbRIc0eGGV5UtiBPdT7FYVGiUxSv0kX62KPCFAgfqMvk6ttWI4j6V_SgH9JeqtGq0o29mo0K-cNhton3EbfDTcb_hIYxEJ0SEjwDx6wXIN92fyEIkSG9ZgdOQ3VpRaYBEO9XfU-MzDQwo1HW4ZcQG4MpS-UEa3wbzew6csnvQy_HNDdeZTGY40L");'></div>
+</div>
+<!-- Square Item -->
+<div class="aspect-square bg-gray-200 dark:bg-gray-800 cursor-pointer overflow-hidden group">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 group-hover:scale-105" data-alt="Blue sky with white clouds" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA7yoy4GJ5Q_nl_LOfVewG6ERY0AMDFxXoaplfgv0EIJZkDHi4_PCcpcpr1fpKwbFmiUlx4ntYvZmPJ25kv6lsRoWLL5IoULBlzKYat4svayNyFWHsC6Y_lR5g08rXDTpPS226kBx7Mx4bM50u4Ss-AG0K1wC43AZVDRaDJ86rjulJ8oS8H4B-ahCTOtlbV73FgIyGAiYxXuU7AztDYbZsDwRvy-y0veyfZqysldLKuan8vmlwp7T8-4XMLK-gpZE4mGp1MhbpeMQ-7");'></div>
+</div>
+<!-- Square Item -->
+<div class="aspect-square bg-gray-200 dark:bg-gray-800 cursor-pointer overflow-hidden group">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 group-hover:scale-105" data-alt="Urban street photography at night" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAf8Bg64OmBFnoziwWAJVGjZhfK07EhlRyIHzMzzmQEehuruN08yhWPqatdXo5usfBOK5Fgt72Ybb2kwUQ23fWW-ctMsy34uxNkAafAWx_l-KvlApEKgl5c8gapcj_RklZuyUUHfjZxIRitCZPoTrQpTaNdpTCRmfLrwODCie3eus-iSSV98MQl8_5zz4cvsGqR2bJxTjknvxwi2WlGJ5qzNdmCF-fD5OQjLT6cLxPOFuKslV7ei-1gdMrezRwihJpiFyzhsfq19e9B");'></div>
+</div>
+<!-- Square Item -->
+<div class="aspect-square bg-gray-200 dark:bg-gray-800 cursor-pointer overflow-hidden group">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 group-hover:scale-105" data-alt="Abstract colorful geometric pattern" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAy5PdrD02neoSVyiibOPnQ9YTn97PSRFAy_mk4F57j-YXGy1cr17IxjSiS6nBn1BzDhcSqlXwjjs4y8DcHtyN1XFvj2226WzvORqRCqptNzXn16CY5G2ozn8BEPYAEoqzQCfKyVSwAl57JWMqeQDucBSzJej9faKhvKZJT17PiwZt8gFqmr-bU5n77dgEQY2DhUd5HINNhi5roeWrnz5owop35lUpnXZwnPTEjlFONu9Cf8Lb4O7nkQ3o9MfZcM8je_fPxR0Czw3O-");'></div>
+</div>
+<!-- Featured Large Square (2x2) -->
+<div class="col-span-2 row-span-2 aspect-square bg-gray-200 dark:bg-gray-800 cursor-pointer overflow-hidden group relative">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 group-hover:scale-105" data-alt="High quality fashion portrait model" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA1GBOFCMc9egFOisQP_mcOMWQ42Fkx2h4_dE_ckLrHQf-W9Hg7JUHj_1CCUHzC80L4gYwl_c_eRCr3XARnU7kqrDaxwNdSKmm_E5nGFv7jjjOJphO4rkcC__u-f_tQA4CcDSbZcliDDVTNDECMdi9wHw3RaZRO2QcC87JSf1oTBZSU9I_5_0Q23JEDUhQ8oAm5e8G4HpcbZFKSTjETxHhpY-DucMn-947M3L23hLSMEWzitzWaIqgdCxh1wnRKo_PL4nlrZuQdGWCJ");'></div>
+<div class="absolute bottom-2 right-2 bg-black/60 px-2 py-0.5 rounded text-xs text-white font-medium flex items-center gap-1 backdrop-blur-sm">
+<span class="material-symbols-outlined text-[14px]">movie</span>
+                        0:15
+                    </div>
+</div>
+<!-- Vertical item -->
+<div class="row-span-2 aspect-[1/2] bg-gray-200 dark:bg-gray-800 cursor-pointer overflow-hidden group relative">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 group-hover:scale-105" data-alt="Tropical beach palm trees vertical" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBSaDNACeZeJJ35IWYbsiheB-owLvT9mv3p-oIx6zWLRHfdEfGtroqHMkLIKjaUFOIAbFcOkm5nt-yLbeNNY8XLtMwtvmCob396x1KurkdxaNQNHZR0q5KPD8sw5c7bOy9QFs6oxufKa80HEZDPWk6te66n2ZcCnPIPEzrhx0aJQc5_maovbjd3iSz4e8YvZk6XdFw50w-EcGaGyOsqblHQGOQ0XWLfiZN8PYfKqFNbTkedAPYlvPjB0FjmZxm36qrNc0r-qjkvaaCS");'></div>
+</div>
+<!-- Square Items filling the gaps -->
+<div class="aspect-square bg-gray-200 dark:bg-gray-800 cursor-pointer overflow-hidden group">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 group-hover:scale-105" data-alt="Delicious food plate closeup" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDnaB6T5Ot3jAsR_JHfdZsIVYY0PWuQMn4LtEwcsVjyYcB9k25Kq-U67IG_raAU74iVtVKteMhfpyy49ZhX-62dZD7qkIqi3dVLWUAdna3bE88Db5u8W7axyyGzH85H-DvK5rMqK8N_fUip9kdIM3VJNLt2pfMB9_6zsp6x5HFG-9bJtPrXh-oshfedHUWiXGDpyfuGTUrEY6EmRgCKZyPi2C4GazRRmJxhvesgVl_bFS_gsaVyyZFP-x2FKs1vsqvBLKK0sHJMihJj");'></div>
+</div>
+<div class="aspect-square bg-gray-200 dark:bg-gray-800 cursor-pointer overflow-hidden group">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 group-hover:scale-105" data-alt="Close up of a cat eye" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCAX3VcW8jXC4wp7maUDRW2wuIOfIdrQfldo1TaADdPOS3cKV2mRbV6KaepKIz0qOdJ5_iW0ePqfZvhX82qiAwMbBkUVKI7rknWPr1q32QjaH9ijvx1asYQskUzmXeL46WCAGGo6KquRxEfY5drVV7bzO1fBdZwWZXDzj3eAuei88p9xoSCFTRmo02doW4YZSfsB0Wi2BP6iL7OLhfNT-zroxT6_mLVh975-KOX25Zo5uHLWt41aQ4yzS0rHiLWks17Wsqtb9NojtN5");'></div>
+</div>
+<div class="aspect-square bg-gray-200 dark:bg-gray-800 cursor-pointer overflow-hidden group">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 group-hover:scale-105" data-alt="Modern architecture glass building" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCliknI6A1dOdnxunIqW3ZGWlGttYPNB5j6daurGtEL9RR3D1kRfWYQbGJNYB_9b7KeOZZsXf0QPJawWaGehDJyvK6dOD9JW42yqPrv4kNLIdi-C9OhwMUd_bPeKdW-gy2Tcee2BIuFiAyHHo8qEGtkZOF1SKnhQmlxmMPOuBq9EsBsC3ljfaVvpaQDJqGBV7lQDjWjg_w0BuMdNIEPkO5K_DW8tZ0cVybv9Hapln5FV8DJDL_V43Dmrp2BB9a2GwAeax4AQo5kwmBr");'></div>
+</div>
+<div class="aspect-square bg-gray-200 dark:bg-gray-800 cursor-pointer overflow-hidden group">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 group-hover:scale-105" data-alt="Neon city lights reflection" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAPE07i7wLnBSNbwJvlNNmiTM90-qWdlCCZ_1X8Oa20CGzAP8t7aHmohcolKWAdPMk9E142Fg-iuARzNyq3D-MNMQG4u5tiW04J83VxSfY_SMHSfL6QnlNWToYB3Ho8WJOdWqJNeXhBsjma8bLAp4vVUOKM1w0GQvsKsVBFUCrMVp1AxFh4AxsTY5U3pbKoTBvMHmOerkkHXEh6KONVYAgKeQIh0StwyaWEQzvy7nrQfgUfknJuyPZP500EQPqEFaGsJyU2x8yqulid");'></div>
+</div>
+<div class="aspect-square bg-gray-200 dark:bg-gray-800 cursor-pointer overflow-hidden group">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 group-hover:scale-105" data-alt="Mountain landscape with snow" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD1oEJySyrv6tzRVQuybNUxBLUtH8L64BH_o1XNo1GEQuDlPd0uMGNqZbEDRvgJoI6XfXfnuQO-AbJCiGXzsc7st9Q4LfpG-4J3v1F6zjCmzqE24H54tn9sFQdDONYCt2mgFsgvUh6pZuiVm1Juq5P5UreYcbr99GasCy3SPpU0bu5Y0LYpLDjpFHr8XVNWTB-xfw1UA24mbzOANecu-ejGvIFe8gDT3TUvEii9XGQZckEbFh-57rM2hxOgZH9X85nJ-nLayIDlOkOB");'></div>
+</div>
+<!-- Another Vertical Reel -->
+<div class="row-span-2 aspect-[1/2] bg-gray-200 dark:bg-gray-800 cursor-pointer overflow-hidden group relative">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 group-hover:scale-105" data-alt="Dancing person in studio vertical" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBZUrWKz1AhZf2xcz9ePAjaFym9rE-QgZka-PL6iU2Ovu1k4b2T1sQdZCpw05CW2nYsW4WwuESOwxBbtZug3BDpA67P_oxjYSiuJnoTwCGDdR4VwxAsiIDEzuu7zqrWS-4KxOW1UzNtzYM51SfwaujgiP2yb2qpIn5uuVDloGTpjRF8blfNeENIH28yfOb09WH_fYSwCfwFGHbBwfEu8KHULZMLJz65qRmEVSWms0OSxswBAFjyG5LgkSpBfKj1weio_AC2TG7CEvWR");'></div>
+<div class="absolute top-2 right-2 bg-black/40 rounded-full p-1 backdrop-blur-sm">
+<span class="material-symbols-outlined text-white text-[16px] block">play_arrow</span>
+</div>
+</div>
+<div class="aspect-square bg-gray-200 dark:bg-gray-800 cursor-pointer overflow-hidden group">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 group-hover:scale-105" data-alt="Vintage film camera on table" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuClwa6Y1szCQMXLuzOb90irwj35SsfJymEYwI0B-Z3Ii7bkuxVwEta-D-8I1oRNzRd_Lk2kjKno8hOLRM51gZUXE8nQvYFKJ5gb5cBHNdU7KOU80-Yx2kAQSb1RoR9uVDsKUQBJH8nqIZrqeGPC7mHOY5WUaGxnWb26SYniPoytoxGCRa-X3b5LIIdlAQc8OTg0ziRuwN7WWlVqenWJ6TzU9MCUhqG13avyUkZFMevlB09X0INlzI2XjIqIStO1531pjNh2IwV_gOnp");'></div>
+</div>
+<div class="aspect-square bg-gray-200 dark:bg-gray-800 cursor-pointer overflow-hidden group">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 group-hover:scale-105" data-alt="Succulent plant top view" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDDsi0qv3Yh819zp1i33FGWYQ4Ck4wRuEUVW2JZ4ATLiVX0QJIqs1HhW6LrSDGJNze1Y4DP4HW5ZFnOWTdXQclZmXJ6lYaf881124A4603T2-Yuts2OfM1yrVzOikNC34Wf97QYX8I10GiphLnHE9VwekIOIncJ9py4OvFp2uVs_xXE830Ja8Jp2iSc9RRYF9_eNDpleAkYPBsFvXp7AbchOGOS8dvqKQZDWA34a8EQ2_TDwtq3QKG42WveMZ0-VyixA6qeHC7pkmiY");'></div>
+</div>
+<div class="aspect-square bg-gray-200 dark:bg-gray-800 cursor-pointer overflow-hidden group">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 group-hover:scale-105" data-alt="Concert crowd with lights" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuArTBzW-dVVgdQUAcIEoSzIC0rrymz3U0l-9aNhXLtAywL5rRztLAf5yBYNDvelhoqu5J-H5-2FTHj8qgCvZ2f3ZAFj6zxOL9u9NismOWJnTpM2OArDHE3BR2Nr2kRH0uJhiL1o8Gp_2TaVmRplYPNiSUxnOwCGhGTwTfUGXgmH8CeE83EER42k4ZdXnHX1Y_MQ5QgUnl8hy32DNj_szfxEVCh0hkmbTratzi7oKIThWV2_TsN3DrXteCzkp3p47J9veGcxjUTtDsvx");'></div>
+</div>
+<div class="aspect-square bg-gray-200 dark:bg-gray-800 cursor-pointer overflow-hidden group">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 group-hover:scale-105" data-alt="Detailed texture of leaf" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB98LzqFXQdC0xYNKAtrzAJ0lxAR-voeB132_mxJukGid8xZPmbARlqFnLX0SXy_1u3RzgvWQgkktHLEVxfhVTAhmtihyz8luP3wzXQ_-OWJzrdTIFVS0WBEowkAPmHW7LkvJttpx3DhbwWDn1cT9EHwJ-ulzJz866C9YOHTmixzUGhLUnr-mM8vfXWyoNlKGPMZfWPuFKRsvRcjDB1VsDDhDO075tPjnt4GzHFu1iuWBWenhgD1nVcmW2zLnxaRRrwAGymgGcPLOUX");'></div>
+</div>
+</div>
+<!-- Loading Indicator -->
+<div class="flex justify-center py-6">
+<div class="animate-spin rounded-full h-6 w-6 border-b-2 border-primary"></div>
+</div>
+</div>
+<!-- Bottom Navigation Bar -->
+<div class="fixed bottom-0 z-30 w-full max-w-md border-t border-[#f0f2f4] dark:border-[#1e2532] bg-white dark:bg-background-dark pb-safe">
+<div class="flex justify-around items-center px-2 py-3">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 group" href="#">
+<span class="material-symbols-outlined text-[#616f89] dark:text-[#94a3b8] text-[28px] group-hover:text-primary transition-colors">home</span>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 group" href="#">
+<!-- Active State: Filled icon and Primary Color -->
+<span class="material-symbols-outlined text-primary text-[28px] font-variation-settings-'FILL'-1">search</span>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 group" href="#">
+<span class="material-symbols-outlined text-[#616f89] dark:text-[#94a3b8] text-[32px] group-hover:text-primary transition-colors font-light">add_circle</span>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 group" href="#">
+<span class="material-symbols-outlined text-[#616f89] dark:text-[#94a3b8] text-[28px] group-hover:text-primary transition-colors">favorite</span>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 group" href="#">
+<div class="h-7 w-7 rounded-full bg-gray-300 overflow-hidden border border-transparent group-hover:border-primary transition-colors">
+<img class="w-full h-full object-cover" data-alt="User profile avatar small" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2X2WjkCmKlMfACIQDcn47f-hC5azpz3g12owXz7SZlpKuGoITbfiGSFUDTBt_FyIYECl85UW2Z1WVRCFpRec6gWkEJwHgHjX39dR0Tnh-98QID1ubbvnK_yulFSIpgiUfccdUWjW77nkJGZU1c0sAYmPc_4sNt5-DcSBENdfc_waf8iyN_Y58MH_2WmUf9DJuvEaZwzhMZh0AOKMBVugAfiL4GF-PU9VyqYVDmk6ovLhRr0_gnI6mMqG51CF1fqeHF1-5T9si9EjO"/>
+</div>
+</a>
+</div>
+<!-- iOS Home Indicator Safe Area spacing (simulated) -->
+<div class="h-5 w-full bg-white dark:bg-background-dark"></div>
+</div>
+</div>
+</body></html>

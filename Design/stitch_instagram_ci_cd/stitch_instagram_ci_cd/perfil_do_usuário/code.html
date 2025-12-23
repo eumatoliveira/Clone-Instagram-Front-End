@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Perfil do Usuário</title>
+<link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#ffffff",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Spline Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        /* Hide scrollbar for Chrome, Safari and Opera */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        /* Hide scrollbar for IE, Edge and Firefox */
+        .no-scrollbar {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen flex flex-col font-display text-slate-900 dark:text-white overflow-x-hidden pb-20">
+<!-- Top AppBar -->
+<header class="sticky top-0 z-50 bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-md border-b border-slate-100 dark:border-slate-800">
+<div class="flex items-center p-4 justify-between h-14">
+<!-- Left Icon: Add Content -->
+<button class="text-slate-900 dark:text-white flex size-12 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined text-[26px]">add_box</span>
+</button>
+<!-- Center Title: Username -->
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-slate-500 dark:text-slate-400">lock</span>
+<h2 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] text-center">juliadesign</h2>
+<span class="material-symbols-outlined text-[20px] text-primary">verified</span>
+</div>
+<!-- Right Icon: Settings -->
+<div class="flex w-12 items-center justify-end">
+<button class="flex items-center justify-center text-slate-900 dark:text-white">
+<span class="material-symbols-outlined text-[26px]">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Profile Header (Avatar & Bio) -->
+<div class="flex flex-col items-center pt-6 px-4">
+<!-- Avatar -->
+<div class="relative mb-4">
+<div class="bg-center bg-no-repeat bg-cover rounded-full h-28 w-28 ring-2 ring-offset-2 ring-primary dark:ring-offset-background-dark" data-alt="Portrait of a young creative professional woman" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCQXoib383919PPDygWEoNTY9biDZVdxWGaqHEB9UGVeBXPu4sm_yjasdMA_HAN26TenSmaPDUAjVT_neRmR1Qv0JM5Zp1mfo2M1H-Qn_TX6aDz0A7ERuP0-6aKn_bAyEj9By6XAv2gCWzcE5lDkOt9z9MBq6poBL5MTicLnSzMeV2zdegKEDJlU0vaEoz6RE8rgLcjgEHPIzk61dU1W5WPHcnb1Xc1peruma-gNMNnJ0tphGhlfVNcu71B_aRxbDKpsMg4U9RA69vW");'>
+</div>
+<div class="absolute bottom-0 right-0 bg-background-light dark:bg-background-dark rounded-full p-1 border border-slate-200 dark:border-slate-700">
+<div class="bg-primary/10 rounded-full p-1">
+<span class="material-symbols-outlined text-primary text-[16px] block">add</span>
+</div>
+</div>
+</div>
+<!-- Name & Bio -->
+<div class="flex flex-col items-center justify-center text-center max-w-[85%]">
+<h1 class="text-slate-900 dark:text-white text-[22px] font-bold leading-tight tracking-tight mb-1">Julia Silva</h1>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-relaxed">
+                Digital Artist &amp; Photographer 📸 <br/> 
+                Capturing moments in blue. 🌊
+            </p>
+<a class="text-primary text-sm font-medium leading-normal mt-1 hover:underline" href="#">julia.portfolio.com</a>
+</div>
+</div>
+<!-- Stats -->
+<div class="flex justify-center w-full py-6 px-4">
+<div class="flex w-full max-w-sm justify-between items-center divide-x divide-slate-200 dark:divide-slate-800">
+<div class="flex flex-col items-center flex-1 px-2">
+<span class="text-slate-900 dark:text-white text-xl font-bold">145</span>
+<span class="text-slate-500 dark:text-slate-400 text-xs">Posts</span>
+</div>
+<div class="flex flex-col items-center flex-1 px-2">
+<span class="text-slate-900 dark:text-white text-xl font-bold">12.4k</span>
+<span class="text-slate-500 dark:text-slate-400 text-xs">Followers</span>
+</div>
+<div class="flex flex-col items-center flex-1 px-2">
+<span class="text-slate-900 dark:text-white text-xl font-bold">450</span>
+<span class="text-slate-500 dark:text-slate-400 text-xs">Following</span>
+</div>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="flex justify-center px-4 mb-6">
+<div class="flex gap-2 w-full max-w-sm">
+<button class="flex-1 h-9 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 active:scale-95 transition-all text-slate-900 dark:text-white text-sm font-semibold rounded-lg flex items-center justify-center">
+                Edit Profile
+            </button>
+<button class="flex-1 h-9 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 active:scale-95 transition-all text-slate-900 dark:text-white text-sm font-semibold rounded-lg flex items-center justify-center">
+                Share Profile
+            </button>
+<button class="h-9 w-9 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 active:scale-95 transition-all text-slate-900 dark:text-white rounded-lg flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">person_add</span>
+</button>
+</div>
+</div>
+<!-- Highlights (Stories) -->
+<div class="flex gap-4 px-4 overflow-x-auto no-scrollbar mb-6 pb-2">
+<div class="flex flex-col items-center gap-1 shrink-0">
+<div class="h-16 w-16 rounded-full p-[2px] border border-slate-200 dark:border-slate-700">
+<div class="h-full w-full rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center">
+<span class="material-symbols-outlined text-slate-400">add</span>
+</div>
+</div>
+<span class="text-xs text-slate-900 dark:text-white">New</span>
+</div>
+<!-- Highlight 1 -->
+<div class="flex flex-col items-center gap-1 shrink-0">
+<div class="h-16 w-16 rounded-full p-[2px] border border-slate-200 dark:border-slate-700">
+<div class="h-full w-full rounded-full bg-cover bg-center" data-alt="Abstract blue water texture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDCBddoA_O8a1gjTwm3HLwcW4Aii6zdpHtpj5taxVxjdKPlYa7mr4-5sN71009ip0R22JmWECNDgmfohjSP-1sK5VwLuTbUgk0zp8wubPWa7YPhvr-3KgCIw8Sn8TGrayKUCyFRMWLhSjH6qet4GLuGY4oZF57gxSW001Fnq7WrAQc9oErG97Hz2WhvQmmYJ1N1r-WZHcf74bcjVxJ80_4tFEgoF6cn1fMp4rOR1dQ71ze-HYXMUG9uXbZm2Dgr8vQ3c_uF6TVGVhs6");'></div>
+</div>
+<span class="text-xs text-slate-900 dark:text-white">Travels</span>
+</div>
+<!-- Highlight 2 -->
+<div class="flex flex-col items-center gap-1 shrink-0">
+<div class="h-16 w-16 rounded-full p-[2px] border border-slate-200 dark:border-slate-700">
+<div class="h-full w-full rounded-full bg-cover bg-center" data-alt="Close up of art supplies" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB5Tz1APlzIpJKKieYBDp0XtRzXoXiVq231i-JzSgOoF4RbEKlKfHxYPrmEvCXYM0uhdS6c3rCxa6oEQI7ZUdPLU5VSv_1Yj2WBglvq8NqrkC6pSZCSZQw0O6rgdE8kCA2C52vqJgTo0flrBRUMFin7Pchkewdqhm1HsVpfEDWmA-PXE8mQi0BoMaGRqs-W8DNIB7xM5ZOsM7TJTwXjJjW7KXDzT-REh106lJpiIeFIbCptg8zStDaan9aSVurC7dpTHrPrhMf0rwhB");'></div>
+</div>
+<span class="text-xs text-slate-900 dark:text-white">Art</span>
+</div>
+<!-- Highlight 3 -->
+<div class="flex flex-col items-center gap-1 shrink-0">
+<div class="h-16 w-16 rounded-full p-[2px] border border-slate-200 dark:border-slate-700">
+<div class="h-full w-full rounded-full bg-cover bg-center" data-alt="Work desk setup" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAiiKJ-ZM9pIBW3mR7IzPKIMKW3KrutqHbiTIqg4bECjV9Zn_GMTX_TDh-hFJmZYuy35pKA-1HjymynemzrhnxRbWyMD2JC6IrVlDPxcX0kiMy4BrB_GR3bF9scxZVl-WikXgw0naC-OIQS1ouu16vmsObIUmEwbJl5uTvUcRI9BpV4teeKHB8pXSD_nWOGAfXAVlxlXyVLCYjX5E5yw9PUkdE5oOwqAc9lvgBC72T0Rcn4eh038fCH_S86_OAbpwuRFioTqGfxmvEu");'></div>
+</div>
+<span class="text-xs text-slate-900 dark:text-white">Work</span>
+</div>
+</div>
+<!-- Tabs -->
+<div class="sticky top-14 z-40 bg-background-light dark:bg-background-dark border-b border-slate-200 dark:border-slate-800">
+<div class="flex justify-between">
+<button class="flex flex-1 items-center justify-center py-3 border-b-2 border-slate-900 dark:border-white text-slate-900 dark:text-white transition-colors">
+<span class="material-symbols-outlined text-[24px]">grid_on</span>
+</button>
+<button class="flex flex-1 items-center justify-center py-3 border-b-2 border-transparent text-slate-400 dark:text-slate-600 hover:text-slate-600 dark:hover:text-slate-300 transition-colors">
+<span class="material-symbols-outlined text-[24px]">movie</span>
+</button>
+<button class="flex flex-1 items-center justify-center py-3 border-b-2 border-transparent text-slate-400 dark:text-slate-600 hover:text-slate-600 dark:hover:text-slate-300 transition-colors">
+<span class="material-symbols-outlined text-[24px] fill-current">assignment_ind</span>
+</button>
+</div>
+</div>
+<!-- Media Grid -->
+<div class="grid grid-cols-3 gap-0.5 pb-4">
+<!-- Post 1 -->
+<div class="relative aspect-square group overflow-hidden bg-slate-100 dark:bg-slate-800 cursor-pointer">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Misty mountain landscape at dawn" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAAxZzOZu10eud6IQ8X0fOmS68Q0HEJ1OVD7mNWIKsGZ0yl5x3YvN-SOnnF58NKQUwb_zvIt67TcGA1oDGaB_UW-E4IovGvq5t0pFWf2E_wTZaG60Ly1Qs9n51JJTcFQ7K2lIgjqcTy36WuPBeXQdVFecNiCSd6d9fW8jAllZnHtsSTX-ZDPYgv5-JeP4ryAbdfPDJ5Ac4SIQkQ6vk9qXWxmZl_80ujKSURWeFVhXFwEUFca9Rc6csypZYica-_qYMk5u7ReWyy3zyQ");'></div>
+<div class="absolute top-2 right-2 text-white drop-shadow-md">
+<span class="material-symbols-outlined text-[18px] filled">filter_none</span>
+</div>
+</div>
+<!-- Post 2 -->
+<div class="relative aspect-square group overflow-hidden bg-slate-100 dark:bg-slate-800 cursor-pointer">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Minimalist modern architecture detail in London" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDmF3uVPfDFJVp5-UWhZ6vwc3UAzXIAuWeN6UWRMXGkeLUxskomTMnVTtxfxyn4Qkw3Di1eWrr3ljTvBBMGAyIeCnVvXZiyja8SnufiK9HaRSzVQhMfDoEMy48FZ2SH6VyJ8h2px0XcRUqxiaC3e8s_jq3kFd4NKJTxuZSTIB8Gr2ftEVClYXaamIYb-nHj4cGfdOFzegE-kzpF_azsSCVJ2eeEVW9n-OBfa-cTMBolX74MfogalH6F_pK5s_SFJWX_GF69YYKMh4Rt");'></div>
+</div>
+<!-- Post 3 -->
+<div class="relative aspect-square group overflow-hidden bg-slate-100 dark:bg-slate-800 cursor-pointer">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Calm beach with blue water" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAzB_KMAY7C0zpi3n33VFwSNK5MskwU5-JcnTJB1_6EUGWW5tqZXwa6BtGa560N822qlWa6iFe1Baavfco4leSS1nuuq6yzkHedZFn7K_RLteNOQikA9XkCFZPJktfMBxhlA76_22l85alSUeDNyooC6Eu7OBvSrK4HwuHHMFNBy-X6ghKBgklNTDr-kQWJoWwFmDyPP9NxrQ3MpeVBJK-xb25hRGIXsP7J6faaY5wNwmg4Jt6iB0mNR5OvI_CdE6-cz5rILBli6w8F");'></div>
+</div>
+<!-- Post 4 (Reel) -->
+<div class="relative aspect-square group overflow-hidden bg-slate-100 dark:bg-slate-800 cursor-pointer">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Cozy living room interior design" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBOlKLyQVmx5-bysCTrP6tkxmUedF20ECF0sPEO83-20vjPOaz5WR_o594xpNowQGr1uAyqaqda0yhw3yaTKaa7ruGxaqyeQyMImFc7ARlkJKksjprm14t6A2hJrZ2AvFnWs5fXeqXUDOwL574YGIDgxoZHDTOEKA50UA1C2fAZb5LbDavjP3T7BHlwb6ObdPavCuwraoAzq2M4x4xQ8j_CNlkmsTXWksAYlshSG5oQduO2RTWpmToe7cKwL5RJknChQ_b0N0HQtJqi");'></div>
+<div class="absolute top-2 right-2 text-white drop-shadow-md">
+<span class="material-symbols-outlined text-[18px]">play_arrow</span>
+</div>
+<div class="absolute bottom-2 left-2 flex items-center gap-1 text-white text-xs drop-shadow-md font-bold">
+<span class="material-symbols-outlined text-[14px]">play_circle</span> 2.1k
+            </div>
+</div>
+<!-- Post 5 -->
+<div class="relative aspect-square group overflow-hidden bg-slate-100 dark:bg-slate-800 cursor-pointer">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Product photography of a white watch" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAcJkV02MC2JNW0U7q-UYU-DJhZqKP4OLrysLqEm7T07SWT2I3OEK-qivzCOjEIY-3Iabcxk8FY-Tiu1kbUFmY3e1xWi8D30iGfsxwScx_7tp5ZCCVSdoFQyWQvryEbCQe23qVtlr3KhXPmEjWYH6hXbJkgnEj5_VEDR7FqlS6nG_GkB5RPKX-QbOEPL_0eIkmcEWNLPUi6HYy0jJpTZ45MpDZI2iaai9FIi-C-E0pFuaYXnVgKpdDREeh0zEkylQyFn6KRozCVajKP");'></div>
+</div>
+<!-- Post 6 -->
+<div class="relative aspect-square group overflow-hidden bg-slate-100 dark:bg-slate-800 cursor-pointer">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Abstract white shapes and shadows" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD6TJvDuzW-3xnL3nxpjzGegsBrtMmj09-g88Nrr2jHKBKH5dEbKX4Zk7h96oLt2LICYB6mhhwvrsjNOd076lCRgMNF-JXwxXfPBGZx0Fw740gQIz0toW8vVASXd2BmPERvCFztLuuoskXqh7C4HSsBVC6jESLuXRoFS7on_W6xk2udBrUgxp-4VnEWFR_M_az4phKU1gCckz9b81DcdGxafRoCGem9KltLbTvBhLm4XeIqwpUVHbCVgThUhUt_s4fj9JLEYf-c4Fh_");'></div>
+</div>
+<!-- Post 7 -->
+<div class="relative aspect-square group overflow-hidden bg-slate-100 dark:bg-slate-800 cursor-pointer">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Yosemite valley landscape view" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC6jFu96OoIKwt5wM0_Lz5PGA5e97EiW3nHH3LQ234p0rcllNz7BX5ZDeSr7GQTrZb8YmgM2vU5WH661pafcFDO8Fz1uo-yoaw-ZrpmA84qP0Cwrfd6RIeyVyT0c1Rynfq-O6mSlZARcCrPLfHnUGAXPoAwyNaJcW7FU7HHU9xiZiCXEHyf-EMvVJLhzv-i-VAeU02zafdIcNQ0AuJh3X0Ihv0QA5xWA0cXQ9ozX10IGsBD0fmG0TQvjzT4C2rTR7Ux8UT6MqrfwaS3");'></div>
+</div>
+<!-- Post 8 -->
+<div class="relative aspect-square group overflow-hidden bg-slate-100 dark:bg-slate-800 cursor-pointer">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Abstract blue paint texture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCsz8V3d3JyrQmQEZBWyXyGGJ1XWVFmST1l04S_bXXhR9hQWmV4PYsM-pR76QShtZfKH9Ot0aRZSqD87yU9xOJZOjRiVEXKaqkC-5hydtCBfcpWbjbYuUu9hArTuozbpmbyQY7P_OxiZ0Jmzx8uGJCk-NVeRO6wecJG216CGACCCgi3NC8-t7I9wah13mJu8z3KEPqY1VuzH1Kbq5a-R6ea5X7HALiyOZRpWQpGdvXR05iKXQpA8IkLRu5eYO8xFG_O2wGvD-vLUP1y");'></div>
+</div>
+<!-- Post 9 -->
+<div class="relative aspect-square group overflow-hidden bg-slate-100 dark:bg-slate-800 cursor-pointer">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Camera lens close up" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuByNw8YAxhqj4utxFaQpOnS1pnF0PuSxfyv-Ln2ZNH6Ko7tx9KbYS2ZDqUgrC8odYKpqJCKk0siO08RIzasImsEMAEYEZgqNYCxISBqXINo7JoisuPSbA9zbXGhJVtrpSyVQGtpL7lEsVxqVswC0qKJCR2Z9k6Qo7CoTYMjo5p58CgCOfm8h-ao3AEXRluiPEzeq0uQwrJvAMwMzsM7E-c69n6DkxlxocHddle6ZHc31BBZU7myG-Rsccw1V0cIJ0n4d6tuF9xN7WHW");'></div>
+</div>
+</div>
+<!-- Bottom Navigation -->
+<nav class="fixed bottom-0 w-full bg-background-light dark:bg-background-dark border-t border-slate-200 dark:border-slate-800 pb-safe pt-2 px-6 pb-4 z-50">
+<div class="flex justify-between items-center h-12">
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined text-[28px]">home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined text-[28px]">search</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined text-[28px]">add_circle</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined text-[28px]">favorite</span>
+</a>
+<a class="flex flex-col items-center justify-center" href="#">
+<div class="h-7 w-7 rounded-full bg-cover bg-center ring-2 ring-primary dark:ring-white" data-alt="Small user avatar for navigation" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBT74vs3IyeI_w5jA8nEbH23deIEz9OqHfvTLR8RJ95C4R5Q97ADAbhgawrxM24R4VxsBh9KcQYnUY3FP_GgdN1F-EkLmtnh7h3i71sML9b2hyD92RPHbpGdVPJQjf2X9Wxo91aeZvhTiZNlu3hqHGqcHakQ5FC5U9SXlQAFFTXhNdQMhpOqe38NnVnkD--y1s_6Vzor-_jPuY38H0xgljYZmgLIUvOh6j17kHu1P1a6gH9TX1A8gOKxKGBcmx2U8aayHtcb9qBbmeE");'></div>
+</a>
+</div>
+</nav>
+</body></html>

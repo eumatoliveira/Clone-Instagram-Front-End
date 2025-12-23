@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Feed Principal</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#ffffff",
+                        "background-dark": "#000000",
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#121212",
+                        "border-light": "#efefef",
+                        "border-dark": "#262626",
+                    },
+                    fontFamily: {
+                        "display": ["Spline Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem", 
+                        "lg": "0.5rem", 
+                        "xl": "0.75rem", 
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        /* Hide scrollbar for Chrome, Safari and Opera */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        /* Hide scrollbar for IE, Edge and Firefox */
+        .no-scrollbar {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-white antialiased transition-colors duration-200">
+<!-- Main Container -->
+<div class="relative flex min-h-screen w-full flex-col max-w-md mx-auto bg-background-light dark:bg-background-dark pb-[80px]">
+<!-- Top Header (Sticky) -->
+<header class="sticky top-0 z-50 flex items-center justify-between bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-sm px-4 py-3 border-b border-border-light dark:border-border-dark transition-colors">
+<!-- Camera / Create Icon -->
+<button class="flex items-center justify-center p-1 text-slate-900 dark:text-white hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[26px]">camera_alt</span>
+</button>
+<!-- Logo / Title -->
+<h1 class="text-xl font-bold tracking-tight text-slate-900 dark:text-white">Feed Principal</h1>
+<!-- Messages Icon -->
+<div class="flex items-center gap-4">
+<button class="relative flex items-center justify-center p-1 text-slate-900 dark:text-white hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[26px]">favorite</span>
+<span class="absolute top-1 right-0 h-2 w-2 rounded-full bg-red-500 ring-2 ring-white dark:ring-black"></span>
+</button>
+<button class="relative flex items-center justify-center p-1 text-slate-900 dark:text-white hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[26px] -rotate-45 mb-1">send</span>
+<span class="absolute -top-0.5 -right-0.5 flex h-4 w-4 items-center justify-center rounded-full bg-red-500 text-[10px] font-bold text-white">2</span>
+</button>
+</div>
+</header>
+<!-- Stories Section -->
+<section class="border-b border-border-light dark:border-border-dark py-4">
+<div class="flex w-full overflow-x-auto no-scrollbar px-4 gap-4">
+<!-- Your Story (Add) -->
+<div class="flex flex-col items-center gap-1.5 min-w-[72px] cursor-pointer group">
+<div class="relative">
+<div class="h-[72px] w-[72px] rounded-full p-[3px]">
+<div class="h-full w-full rounded-full bg-gray-200 dark:bg-gray-800 bg-cover bg-center" data-alt="User profile selfie smiling" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDvwQQ-tW5MoeMaRgIIsHU3q6IOnIpMd8skOFAm-V_8wQRS0wbCrR0s18JcVlkOfajRl1Wei_68Qxh5g_6OKt7t0cFbQqtK3RUkAy8EG389RYXuJQ1DfGZ_pqAK377jdD7ZGKBdHksw315VQqlAPh25GQDawp8M1IVlcdcN0j7q6IK6VEkKJ875qRnuhguGMFG_qW_JyUnkrQGMQfTbP9lQZW_BW7ICTpoaA9MfUinKnKFmeCY5m0mGN7L0T0fmrTOeipKmPr3zNMH-');"></div>
+</div>
+<div class="absolute bottom-0 right-0 flex h-6 w-6 items-center justify-center rounded-full bg-primary ring-2 ring-background-light dark:ring-background-dark">
+<span class="material-symbols-outlined text-white text-[16px] font-bold">add</span>
+</div>
+</div>
+<span class="text-xs font-medium text-gray-500 dark:text-gray-400 truncate w-full text-center">Your Story</span>
+</div>
+<!-- Story Item 1 -->
+<div class="flex flex-col items-center gap-1.5 min-w-[72px] cursor-pointer group">
+<div class="h-[72px] w-[72px] rounded-full p-[3px] bg-gradient-to-tr from-yellow-400 to-primary">
+<div class="h-full w-full rounded-full border-2 border-background-light dark:border-background-dark bg-gray-200 dark:bg-gray-800 bg-cover bg-center" data-alt="Woman portrait with glasses" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBd7B_XMgiasE3NTW06MUDTGZdxp1-C4uFGSAApm5eNL9bxk60gpZJutixqex15Ko1IooezPC9cXImQebTKUUQrQFXL6M4tG7SwXNLQFETeH8vpd-W-7aapTyaylPwBo3kxsJawQ8QsyPmcj7ULxjS8AeTJgi7HGM9hWzISB3HHzcwOKBSmALVqZ5acQx0fs31V5m_Z2MCIwlJwPBX1yjjAurW9FsP78KmwCwSy_IW4lpHuL1NItpfp6AjTvIo3nfAmFiKbPWmSR4JC');"></div>
+</div>
+<span class="text-xs font-medium text-slate-900 dark:text-white truncate w-full text-center">ana_bel</span>
+</div>
+<!-- Story Item 2 -->
+<div class="flex flex-col items-center gap-1.5 min-w-[72px] cursor-pointer group">
+<div class="h-[72px] w-[72px] rounded-full p-[3px] bg-gradient-to-tr from-yellow-400 to-primary">
+<div class="h-full w-full rounded-full border-2 border-background-light dark:border-background-dark bg-gray-200 dark:bg-gray-800 bg-cover bg-center" data-alt="Man smiling in outdoor setting" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBmI91vqti1zyGTniDHV2Oh73YnBMYCfaNEfk8lk6c4zY0Jtg6wCEXnTd8KKfQQL3QBH_F2Fn_T-0Acg5-jrdtFvqw-mbG8Z0Qq1lMIAUe92QOLqoMl16nP8aHEAK3ccNrCAcOFJzky3gGAGvaUkF67HO07XNLjTNguaxMN5xNXtJ3fzd02oX28cCQAgz7Pt6L6vrnqQMr_BjJAHPu3WROPDTZ-S3_JwptjvWZnKeaZRiW0PgHAYRo4JPPZ9uLthcKFuMF9ta8tiWzD');"></div>
+</div>
+<span class="text-xs font-medium text-slate-900 dark:text-white truncate w-full text-center">carlos_dev</span>
+</div>
+<!-- Story Item 3 (Seen) -->
+<div class="flex flex-col items-center gap-1.5 min-w-[72px] cursor-pointer group">
+<div class="h-[72px] w-[72px] rounded-full p-[3px] bg-gray-300 dark:bg-gray-700">
+<div class="h-full w-full rounded-full border-2 border-background-light dark:border-background-dark bg-gray-200 dark:bg-gray-800 bg-cover bg-center" data-alt="Woman laughing in cafe" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC7Jkioo5ZAefgZfSH08oJd7-MKPImg4BYyBrxV-2yP3KgdXu_-3v-qubLK9um1EMG5oqLqBWfLAVSS0fSqc8LHLA7rSFmFeskCn6OeMAIQaaN8fVqWfjgNBRmfdzax3Adi9lwR-BeRVJgbHG9_DEi5lr5usTpZ9ZS6PdvR1Y7LwZtwZGIhyahJUm551HjJfL_ypzAaUdL1g2549cevEW3kStFGws0IT-TNLNonmp_XrWrkiMhmal-nS80AwqxzA4uJHy6WPsNBrEsS');"></div>
+</div>
+<span class="text-xs font-medium text-gray-500 dark:text-gray-400 truncate w-full text-center">beatriz_art</span>
+</div>
+<!-- Story Item 4 -->
+<div class="flex flex-col items-center gap-1.5 min-w-[72px] cursor-pointer group">
+<div class="h-[72px] w-[72px] rounded-full p-[3px] bg-gradient-to-tr from-yellow-400 to-primary">
+<div class="h-full w-full rounded-full border-2 border-background-light dark:border-background-dark bg-gray-200 dark:bg-gray-800 bg-cover bg-center" data-alt="Man with beard looking away" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC8-js5sNq97Efw4_0MXHEVj2gujhNy-0pYOrl4J8v2MVodNPv-Yb_L1Q-iFjt-b90LFmOldOFwSSN0UVvE_XP8zRjiIh2XI2MJBk8FLYg_t7riDTUwm5tgizDRKI9prr8Yfp5hiiJcAQLtuiIUsU-th1kvEKf1_dYqmufYwlzaHITnD83GhHeZqR_qRDbVkrLLsJDDpgxvqBzVI43Ex5xdafVoQ1_7rYAAx_yJo8Ud0oeT-5IAcJEvjaC4UavoU9avfIBnr3J_IJse');"></div>
+</div>
+<span class="text-xs font-medium text-slate-900 dark:text-white truncate w-full text-center">david_photo</span>
+</div>
+</div>
+</section>
+<!-- Feed List -->
+<main class="flex flex-col gap-2 pt-2">
+<!-- Post 1 -->
+<article class="flex flex-col bg-background-light dark:bg-background-dark pb-2">
+<!-- Post Header -->
+<div class="flex items-center justify-between px-3 py-3">
+<div class="flex items-center gap-3">
+<div class="h-9 w-9 rounded-full bg-cover bg-center ring-1 ring-border-light dark:ring-border-dark" data-alt="Small avatar of marcos_travels" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAvgIFAho988WPuSWqiRFNgydsOZkg5BtHoo-4jtUmNS4Hx_hSPSo7SjdkcSo21NX1qElVjxcGD2hm4nHHJDl88WktbZO89CLJ9QqD7GLg00YwEMWw-rYJBL68Tvvlk0XjWPFsLEPSHehgalHe3Ia-C_He1m8yJH1PiDK-QiCRpSndtmJeehyMvfa8c-fYDYWQ9UT2Ql36UnKItCPqepleeP0jO8R2cyFIlTv-QEAVeUkVKLhqGPthimay7FbamsDdjCMYznx-WoUi1');"></div>
+<div class="flex flex-col">
+<span class="text-sm font-semibold text-slate-900 dark:text-white leading-none">marcos_travels</span>
+<span class="text-xs text-slate-500 dark:text-slate-400 leading-none mt-1">Bali, Indonesia</span>
+</div>
+</div>
+<button class="text-slate-900 dark:text-white hover:opacity-70">
+<span class="material-symbols-outlined">more_horiz</span>
+</button>
+</div>
+<!-- Post Media -->
+<div class="w-full aspect-[4/5] bg-gray-100 dark:bg-gray-800 overflow-hidden relative">
+<div class="w-full h-full bg-cover bg-center" data-alt="Tropical beach with turquoise water and cliffs" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCSzrZx6-FCcNE6U0Z7kd53PWCRfGmzUgkoPXYM_213b_h7qNw6gleDpKtKFddZTfgasYsiFs95pfLFWgDrQFa6wf1kX-4OsFlheZtBZ01iREFyYA8UIDm4MXzD0sn3ddjLzL1tFjZPW0CsKGNn9_CrQlpDKOh1cBN7kltMBfgir4C0gQ7U6i7Z175MeMk8-vd8O3Zx3TL-OjYqfU5urImNHqf34h9H5L2kb7SYXLYWEW0x4mfUoUCuslaBzHp47yxUhCWoChr1fjxZ');"></div>
+</div>
+<!-- Action Bar -->
+<div class="flex items-center justify-between px-3 py-3">
+<div class="flex items-center gap-4">
+<button class="group">
+<span class="material-symbols-outlined text-[26px] text-slate-900 dark:text-white group-hover:text-red-500 transition-colors">favorite</span>
+</button>
+<button class="group">
+<span class="material-symbols-outlined text-[26px] text-slate-900 dark:text-white group-hover:text-primary transition-colors">chat_bubble</span>
+</button>
+<button class="group">
+<span class="material-symbols-outlined text-[26px] text-slate-900 dark:text-white -rotate-45 mb-1 group-hover:text-slate-600 transition-colors">send</span>
+</button>
+</div>
+<button class="group">
+<span class="material-symbols-outlined text-[26px] text-slate-900 dark:text-white group-hover:text-slate-600 transition-colors">bookmark</span>
+</button>
+</div>
+<!-- Engagement & Caption -->
+<div class="px-3 flex flex-col gap-1.5">
+<div class="text-sm font-semibold text-slate-900 dark:text-white">Liked by <span class="font-bold">ana_bel</span> and <span class="font-bold">2,453 others</span></div>
+<div class="text-sm text-slate-900 dark:text-white leading-normal">
+<span class="font-semibold mr-1">marcos_travels</span>
+                        Exploring the hidden gems of Bali. The water here is absolutely unreal! 🌊 
+                        <span class="text-primary cursor-pointer hover:underline">#travel</span>
+<span class="text-primary cursor-pointer hover:underline">#wanderlust</span>
+</div>
+<button class="text-sm text-slate-500 dark:text-slate-400 text-left hover:text-slate-800 dark:hover:text-slate-200 mt-0.5">View all 128 comments</button>
+<div class="flex items-center gap-2 mt-1">
+<div class="h-6 w-6 rounded-full bg-cover bg-center" data-alt="User tiny avatar" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuASyduqU4Q5PqebpV-Mpo1KgjB-5tPMn8FShOlY9HVTVJCUl1x6C4biOXTNeaYIvBfMuZB5WRkquJ3LlXtVqe05l3z-KyX1ocx19mVB61iOT5Wwj70_tKITCfEo5L13TLs2glX_GZL-7J2Kiox8nmopAwXlLfDEX8iejYPP92o5Qr09aX-1IxlkBe6WGbBX6Ky0nyDH_T4MGJ4T0xS7d-_wqTP5v1H8tgkMSXb46xgvvUJzys8GhbwKRNNQ2TIqYEGhiyBVgbde7k5j');"></div>
+<input class="bg-transparent text-sm text-slate-900 dark:text-white placeholder-slate-500 border-none focus:ring-0 w-full p-0" placeholder="Add a comment..." type="text"/>
+</div>
+<span class="text-[11px] uppercase text-slate-400 dark:text-slate-500 mt-1">2 hours ago</span>
+</div>
+</article>
+<!-- Post 2 -->
+<article class="flex flex-col bg-background-light dark:bg-background-dark pb-2">
+<!-- Post Header -->
+<div class="flex items-center justify-between px-3 py-3">
+<div class="flex items-center gap-3">
+<div class="h-9 w-9 rounded-full bg-cover bg-center ring-1 ring-border-light dark:ring-border-dark" data-alt="Small avatar of tech_daily" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBNz-XTKH1OcSn-Lv8rR72nO9VYs_D7u_jNg0lXI341U6FNWfPUkS1tHI7NZQHHF8nD7QOEIdYOdKx2cycl7cfG1lCsI8SixzOHPKCFW8SjsnCPuhZ22oT9oXSH9vR2RmflVumT05U6XAoQN5JSaU34OsGmNL6jSM70x_YGu4TQz6lEuE6Q2g-n99Pf8pjDTkrKcPefk3wHoYD9cH_f21Hh6Aa3Y_Ql5enw-LeJSqFae5bdqLBNwbRu5F6xMLyhR3UQSGq6k9oUwe_l');"></div>
+<div class="flex flex-col">
+<span class="text-sm font-semibold text-slate-900 dark:text-white leading-none">tech_daily</span>
+<span class="text-xs text-slate-500 dark:text-slate-400 leading-none mt-1">San Francisco, CA</span>
+</div>
+</div>
+<button class="text-slate-900 dark:text-white hover:opacity-70">
+<span class="material-symbols-outlined">more_horiz</span>
+</button>
+</div>
+<!-- Post Media (Video Mockup) -->
+<div class="w-full aspect-square bg-gray-100 dark:bg-gray-800 overflow-hidden relative">
+<div class="w-full h-full bg-cover bg-center" data-alt="Computer hardware motherboard detail with rgb lighting" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBVcK1JTkrH8V-nHTLzoLEEQLWycwd42SeNUHryumIWeWXUxYl9UzhVi8JTu-XoOxr4yycF8754AC9C6zyKi6el_rhBVyHTyrebsxEMT9ZKuuOXZgpuNDuRuJ5Hh6CqHHJqFRUfqjGOvx2f9fH4hcCPoojRnu8mcj-uwu9zp22OUnGkJi_XL8iKtJDWkXwtkwj2ns6lLQR_-LdTaur-pq38QkgTM6LR6tVbLGQCOjDw1Ufz1UnwRe9MUkfy0APO-Oz6wqWrpRvmRsAd');"></div>
+<div class="absolute bottom-3 right-3 h-7 w-7 bg-black/50 rounded-full flex items-center justify-center backdrop-blur-sm">
+<span class="material-symbols-outlined text-white text-[16px]">volume_off</span>
+</div>
+<div class="absolute top-3 right-3 h-7 w-7 bg-black/50 rounded-full flex items-center justify-center backdrop-blur-sm">
+<span class="material-symbols-outlined text-white text-[18px]">videocam</span>
+</div>
+</div>
+<!-- Action Bar -->
+<div class="flex items-center justify-between px-3 py-3">
+<div class="flex items-center gap-4">
+<button class="group">
+<span class="material-symbols-outlined text-[26px] text-slate-900 dark:text-white group-hover:text-red-500 transition-colors">favorite_border</span>
+</button>
+<button class="group">
+<span class="material-symbols-outlined text-[26px] text-slate-900 dark:text-white group-hover:text-primary transition-colors">chat_bubble</span>
+</button>
+<button class="group">
+<span class="material-symbols-outlined text-[26px] text-slate-900 dark:text-white -rotate-45 mb-1 group-hover:text-slate-600 transition-colors">send</span>
+</button>
+</div>
+<button class="group">
+<span class="material-symbols-outlined text-[26px] text-slate-900 dark:text-white group-hover:text-slate-600 transition-colors">bookmark</span>
+</button>
+</div>
+<!-- Engagement & Caption -->
+<div class="px-3 flex flex-col gap-1.5">
+<div class="text-sm font-semibold text-slate-900 dark:text-white">Liked by <span class="font-bold">david_photo</span> and <span class="font-bold">12k others</span></div>
+<div class="text-sm text-slate-900 dark:text-white leading-normal">
+<span class="font-semibold mr-1">tech_daily</span>
+                        The new processor is insane. Unboxing soon. 🚀 Stay tuned for the benchmarks!
+                    </div>
+<button class="text-sm text-slate-500 dark:text-slate-400 text-left hover:text-slate-800 dark:hover:text-slate-200 mt-0.5">View all 842 comments</button>
+<span class="text-[11px] uppercase text-slate-400 dark:text-slate-500 mt-1">5 hours ago</span>
+</div>
+</article>
+</main>
+<!-- Bottom Navigation Bar (Fixed) -->
+<nav class="fixed bottom-0 left-0 right-0 z-50 bg-surface-light dark:bg-surface-dark border-t border-border-light dark:border-border-dark px-2 pb-5 pt-3 max-w-md mx-auto">
+<div class="flex items-center justify-between px-4">
+<button class="flex flex-col items-center justify-center gap-1 w-10 text-primary transition-colors">
+<span class="material-symbols-outlined text-[28px] font-variation-FILL-1">home</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-1 w-10 text-slate-400 dark:text-slate-500 hover:text-slate-900 dark:hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[28px]">search</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-1 w-10 text-slate-900 dark:text-white hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[32px]">add_box</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-1 w-10 text-slate-400 dark:text-slate-500 hover:text-slate-900 dark:hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[28px]">movie</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-1 w-10 group">
+<div class="h-7 w-7 rounded-full bg-cover bg-center border border-transparent group-hover:border-slate-900 dark:group-hover:border-white transition-all" data-alt="Small active user avatar" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuADVcMgfsN-3-8zRw0PIC6GUgM62jik5aoFZ6qMBQri6QfNXbiDg_CkoWSV1Bbca9_z8fTwBuvsT9VWqtYpFwRmuvMjunld9W7jsEonstFrMAkF-3Fh5Vaj04U_2cPSjXax5SnIbW-o6RPl9bqoJnqAVDu2bifP4YNYF_KQ0T_Iz7Zbz385-idJW4NdzXUK9aKL-NHDy-5GviPIyXWP4J-esjiSwUKqtw_g7BZG-F_5x4kJfZvHFYGS8oLSzPgLTfgPwiWIBbnFevsf');"></div>
+</button>
+</div>
+</nav>
+</div>
+<!-- Font Variation Settings for Filled Icons -->
+<style>
+        .material-symbols-outlined.font-variation-FILL-1 {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</body></html>

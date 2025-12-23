@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Create Post</title>
+<link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;400;500;600;700&amp;family=Noto+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Spline Sans", "sans-serif"],
+                        "body": ["Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem", 
+                        "lg": "0.5rem", 
+                        "xl": "0.75rem", 
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        /* Hide scrollbar for Chrome, Safari and Opera */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        /* Hide scrollbar for IE, Edge and Firefox */
+        .no-scrollbar {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#111318] dark:text-white overflow-hidden">
+<div class="relative flex h-full min-h-screen w-full flex-col group/design-root overflow-hidden max-w-md mx-auto bg-white dark:bg-[#101622] shadow-2xl">
+<!-- Top Navigation Bar -->
+<div class="flex items-center p-4 pb-2 justify-between bg-white dark:bg-[#101622] z-20 shrink-0">
+<button class="flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 text-[#111318] dark:text-white transition-colors">
+<span class="material-symbols-outlined text-2xl">close</span>
+</button>
+<h2 class="text-[#111318] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Nova publicação</h2>
+<button class="flex h-10 px-2 items-center justify-end rounded-lg hover:bg-blue-50 dark:hover:bg-blue-900/20 transition-colors">
+<p class="text-primary text-base font-bold leading-normal tracking-[0.015em] shrink-0">Avançar</p>
+</button>
+</div>
+<!-- Main Scrolling Content -->
+<div class="flex-1 overflow-y-auto no-scrollbar pb-24 relative">
+<!-- Preview Area -->
+<div class="w-full aspect-square bg-gray-100 dark:bg-gray-800 relative group overflow-hidden">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 hover:scale-105" data-alt="Modern geometric architecture detail with sharp shadows" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAaKz2QQY0paEzKX5w9pZyQIxOioRIgSJtXI8xGBuOZYiF26HtP0O4nIdAz1Lq2q58YV4aO7M8b7vlKTs_BWUzgFcwM_Vs5ti0Ea-yPZmzvRIoR1LvBS1D7udy0pCruKIRJI8q-_j2fUBnaKfiOTRtNg_Pz3Vc8wD-ZRUcS1awgtj6-0VwMegadcN3C4TG4jVaOBvoZ4Kbc7196frYVmXQ9vw34Rhe51RGudadKFzekiJt7fqCQQWDfJpCzvjP8TN-SGQCJrsTZ7bfI");'>
+</div>
+<!-- Preview Overlays -->
+<div class="absolute bottom-4 left-4">
+<button class="size-9 flex items-center justify-center rounded-full bg-black/50 backdrop-blur-sm text-white hover:bg-black/70 transition-colors">
+<span class="material-symbols-outlined text-lg">aspect_ratio</span>
+</button>
+</div>
+</div>
+<!-- Toolbar / Segmented Control -->
+<div class="sticky top-0 z-10 bg-white dark:bg-[#101622] border-b border-gray-100 dark:border-gray-800 shadow-sm">
+<!-- Tabs: Gallery/Photo/Video -->
+<div class="flex px-4 py-3">
+<div class="flex h-10 flex-1 items-center justify-center rounded-lg bg-[#f0f2f4] dark:bg-gray-800 p-1">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-[0.35rem] px-2 transition-all duration-200 has-[:checked]:bg-white dark:has-[:checked]:bg-[#1e2634] has-[:checked]:shadow-sm has-[:checked]:text-[#111318] dark:has-[:checked]:text-white text-[#616f89] dark:text-gray-400 text-sm font-medium leading-normal">
+<span class="truncate">Galeria</span>
+<input checked="" class="invisible w-0 absolute" name="media-type" type="radio" value="Galeria"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-[0.35rem] px-2 transition-all duration-200 has-[:checked]:bg-white dark:has-[:checked]:bg-[#1e2634] has-[:checked]:shadow-sm has-[:checked]:text-[#111318] dark:has-[:checked]:text-white text-[#616f89] dark:text-gray-400 text-sm font-medium leading-normal">
+<span class="truncate">Foto</span>
+<input class="invisible w-0 absolute" name="media-type" type="radio" value="Foto"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-[0.35rem] px-2 transition-all duration-200 has-[:checked]:bg-white dark:has-[:checked]:bg-[#1e2634] has-[:checked]:shadow-sm has-[:checked]:text-[#111318] dark:has-[:checked]:text-white text-[#616f89] dark:text-gray-400 text-sm font-medium leading-normal">
+<span class="truncate">Vídeo</span>
+<input class="invisible w-0 absolute" name="media-type" type="radio" value="Vídeo"/>
+</label>
+</div>
+</div>
+<!-- Folder Selection & Actions -->
+<div class="flex items-center justify-between px-4 pb-2">
+<button class="flex items-center gap-1 text-[#111318] dark:text-white font-bold text-lg">
+                        Recentes
+                        <span class="material-symbols-outlined text-2xl">expand_more</span>
+</button>
+<div class="flex items-center gap-3">
+<button class="flex items-center justify-center size-9 rounded-full bg-gray-100 dark:bg-gray-800 text-[#111318] dark:text-white">
+<span class="material-symbols-outlined text-lg">content_copy</span> <!-- Multi-select icon metaphor -->
+</button>
+<button class="flex items-center justify-center size-9 rounded-full bg-gray-100 dark:bg-gray-800 text-[#111318] dark:text-white">
+<span class="material-symbols-outlined text-lg">photo_camera</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Image Grid -->
+<div class="grid grid-cols-4 gap-0.5 p-0.5 pb-20">
+<!-- Grid Items -->
+<div class="aspect-square bg-gray-200 dark:bg-gray-800 cursor-pointer relative group">
+<div class="w-full h-full bg-center bg-cover" data-alt="Abstract blue liquid gradient" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuChMYMDL1gL5zR8ysgzReyBwViQf2dJUS9B-XoqHFNkg-JE1i6Xudv57y6xFDn6j-AAMJX9T0PBqtw9mIu4rq1L4TmpV62MEPBMguHD_K9iRDOFaZBPbyRgG5x3uaTalUbNnq9ZDY3DpEe7lWozJ0tVC_864Vf2ahjp1R9zGiLc-AdnL8wpji2RuEl9t8WS3XjtGN26QHtKKRU4s-eJhbTtuGtjnFEW6BXwG80it6P2wD-9Dj8y4IshMwGopB_mXZ3g_utt_jDw8mRL");'></div>
+<div class="absolute inset-0 bg-white/20 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<div class="aspect-square bg-gray-200 dark:bg-gray-800 cursor-pointer relative group">
+<div class="w-full h-full bg-center bg-cover" data-alt="Minimalist coffee cup on table" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAVPbZsTFkv8TiFpYPnk1W3v19qkT5IL-sCaFqz46UwG7XtLxM1ADxUh4ITxmsMluwPOTZjKSOV0bDfwFOWy317askPq4JTWcykX8WbFcK3mb3RdQdsbbnwbu46wVaWQz9PLZc7UJXqHoYAIlwpQfEVCpHU4nDRBvfrH_uYp-umdzrlj5k7PHwOhG2zmd7yTA85D8PXTUSTbkg5Zj_HejH8zSEOVVl2LmjnhU2OGC8cmytNfchHaEvnzPYaYH8fIIezPL1SxmzVmvLf");'></div>
+</div>
+<div class="aspect-square bg-gray-200 dark:bg-gray-800 cursor-pointer relative group">
+<div class="w-full h-full bg-center bg-cover" data-alt="Golden sunset over ocean waves" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDFB2huKVPnTFrughl6c69g0ZfiDpGzr7HC4T28oR5SgRuMrk706jllj-dJTArCthtylRjTMOL2UsxQMUkPCzO_LMe9d_G4TQ0AsWbZY0BZntAjhltv6SmjXnsdhrKSyFYufdWr4PhCIrUoQKrYM5_rnDq6xtj9RpWZkzIjQAVorXRJu3EsxG2d-ipB8S93TyDTWBsZDCeJkBGLODTinU2Eb8rPPCwABTDz3uXGLXPE-bEFQGjQLDpWn493F80t07uokuU2UU_X9eBh");'></div>
+</div>
+<div class="aspect-square bg-gray-200 dark:bg-gray-800 cursor-pointer relative group">
+<div class="w-full h-full bg-center bg-cover" data-alt="City skyline at night with lights" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD4kQ-gJEqBK0NxfK9UdKf6hPTE3COkYDoc7xA9VlfbhRqM972gmFxCHCOXqkpfPbqupkOaKvBkjQ3Tuqbp4Df7wWJRLkqhvIPwTheW-5VW4wzwmCNfdK4grjzVgFbOqcRwCYRBxIh6mtG58Lu_WyBLs_LKnxDzVF32R9--cTzEM8z4vhEY3rM_fJaRM3n7s7bZmi__zTbBWLxp6eqsYVi-e3f4h6YKPB3aIYK3oNgEiT-OKgOGp5wu-svwY01cKQhllZbK2CgGdcaP");'></div>
+</div>
+<div class="aspect-square bg-gray-200 dark:bg-gray-800 cursor-pointer relative group">
+<div class="w-full h-full bg-center bg-cover" data-alt="Green fern leaves pattern" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAKM_mM4SieN5R4hBBi0YHt6XsjdInS9pAtwXn7c0zinHKjULNE0LRaqewcEwuacgM3ZZWja6_sGUC58_zYhYCAJtIqOS7bgO9rMbabyRpQNM5HZzeZkXIAD6EwaESs3FwZNZG6ZO8Ew6JJn6lzYq7gpnbiYWawcIDNsyhEMixPpez-DIt6aOYcgw8KBuDhxvpQv43g8y7KknT-lAxLYAKisAkd-1b_uFpiJQFuFJaGNf3ERv3PxlH_8RrzfXB-KT00k-Ei1yfbf4My");'></div>
+</div>
+<div class="aspect-square bg-gray-200 dark:bg-gray-800 cursor-pointer relative group">
+<div class="w-full h-full bg-center bg-cover" data-alt="White sneakers on concrete" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBrDIQ9ijfG9qTrJVLu9GCYlnZnX454XWYGNRI_AEMx4Om_bidvwCPmwoI-r_K_NzepC-TpVJkzqJRsrNUypWsyTqfRZ_-TMSOOeMfyop3wSlN9XOuap1UpOYpb53mM7BwnNP94Zd8cBIZ6gYFihAkxLgV7NcH7xC3IFdwUOFX23LcTu_NWrWXLpe1PnyK_39zixcLq9DJUkDTFkbIPuh-9R2-yPXgd7pIoZwXVoLT-54-Y0hTU435E68WjXwu2bsyxUaHp2RtBY-2M");'></div>
+</div>
+<div class="aspect-square bg-gray-200 dark:bg-gray-800 cursor-pointer relative group">
+<div class="w-full h-full bg-center bg-cover" data-alt="Mountain peak with snow" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCeOrmGxUGhKW-VF5xXxDBLrbNX8rNGODmMwYHg3DiZ9snmwZ4X2ob4SyAmJkGANJYncflDqbYs9LEAL5fEBXcnFBvFq_mmM5CjCouG7W7VZC77w4djoNIDo0ijeDOpmciF881vfxeJW0MZS_kjoTwhj1vtimj95qnT14d-UqJvpe9SaPKQXTLapy53qdiuIKEyMEsd4_SHGf7-OBp1sboISBPWGyNS8cd-SIHBJVJD2Lk9gf5EYz8T7VkpaV_IGZYiOc41oI4D8z4q");'></div>
+</div>
+<div class="aspect-square bg-gray-200 dark:bg-gray-800 cursor-pointer relative group">
+<div class="w-full h-full bg-center bg-cover" data-alt="Colorful abstract paint texture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCd8p2l20W3Dhje4fL3NmNHCC2wcIli8HMVixyl38kjmvvb0ZZAZKTaEkG833NJu8OpPgzO7CT1BOSC8WsGFne6soXtEbDm-1COnBzom-kGmgOe7_YhXPSS78HaCySk7kjI5ISK88fhHW0jN905ftlv2-cfQ5dnrbFvJ-Brqu3eU7krawGXt866xO914K8jGej5iCREmIElUC-As0q25o6YM1gH6HQesOWGjPAJbnJZeSOpFAvEOnWjBFPDBtVLm9PtqZ25XIP2sUqy");'></div>
+</div>
+<div class="aspect-square bg-gray-200 dark:bg-gray-800 cursor-pointer relative group">
+<div class="w-full h-full bg-center bg-cover" data-alt="Retro vinyl record player" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBeJl7tamJMyGwkp89D_pgaOFM-_Q4ML8pxSkR2fGByGCiW3sy3JXk3HuhoWUfX1p4GEhB3ZQf97vjAkSRaCTDXVjVf4D0bZ3gAUJMlJ2-Mf86pcXsnGWIuYxkHtxbJG2HaOVUP7euJyoWYJbO83_3e9rPApOu96ncPjtO-R5HlpakWCNmSaF_Mpd2Nf6ILf4dM594RQdUaYqickpCTONNQWfxtQrY_r-E3siwWsoxA49N0vh8saJuA9H_SSVSBfYCzgt-CnQmLJWSp");'></div>
+</div>
+<div class="aspect-square bg-gray-200 dark:bg-gray-800 cursor-pointer relative group">
+<div class="w-full h-full bg-center bg-cover" data-alt="Portrait of a cat looking up" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCxQsJiEMWSoXBwjwUSJJ2CrVyKw7nuJp7Xmi3qIpQIcF-9MTmifWgy4vj0m6Q2WhAHBaE5oOW6qXkosTn9knZQ9c9c-bT3DFa3kZ5tkghfMEz9iAZEyy0VWaCdo6FmbhbIA7taADKW9W8lrSap-lUa3Vtw5m7Tw47EmxR5qiRUEfrkZz_7yQoftcOFPiTO0MGMWM6O-dEw6zj6P5RBXEpVLHsfwTs6rwd9rbWdwyvNPplTSshtVtP1KayeyZjgbc_avbTiVKIN4J7B");'></div>
+</div>
+<div class="aspect-square bg-gray-200 dark:bg-gray-800 cursor-pointer relative group">
+<div class="w-full h-full bg-center bg-cover" data-alt="Neon street sign at night" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAP-zeRtO_j7FUfvIQ_4OsKMXE1AyOBPfWndG2ZOoIYsjhmbSBZT_Em-NoTfYGXZRA6TZiDcofO-tI88n1d3xno1nDDQgCTy1wrheh7_AxkTdFMNF0Ot7VTxRY3t9G7CDd-wkKAmtrFV59T2NqsvBPKg-j9YqcMy0409kXcrrXgtTt1cF0N-EtkIdp6rMOFDhYHHaSmZp6oqKIscDDxrAuL_koZ-oxjJCfyfww_aFjupG8J8NSDszPI3v38zwswDtQ5GLZe8vGrJzQj");'></div>
+</div>
+<div class="aspect-square bg-gray-200 dark:bg-gray-800 cursor-pointer relative group">
+<div class="w-full h-full bg-center bg-cover" data-alt="Close up of a flower petal" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAl6g0re_OBjNuoj5aDfSWMtIKKVHNruXH1sd-46O4Mqj8gBvftEF9YHPcPImRLnuIB9KhrgKRTKTvuW_3sATFk3RQnd8AEaaDuHl9iGd-IeC5u95jP3ghYwKGjMI7kNkGJQHnUmu9SQp2DrUMn8fk9UkpQo8W5eo9lvdEydp8Kju0rdEGID1CdAuk3vwF-ikJpZNOiKjOqgKAHPBpgOk-N3Vh9hQ0GXqv26IP8StVsRx0ZGF3YO03cgydPxpfHy-tkz64SZ8YLT1T_");'></div>
+</div>
+<div class="aspect-square bg-gray-200 dark:bg-gray-800 cursor-pointer relative group">
+<div class="w-full h-full bg-center bg-cover" data-alt="Vintage bicycle leaning on wall" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB5uYSW2IenEWcNVeElHOPEG4_2Pa3nVN_TbCt9HRbjjJr4O5WQXJWlJHKM5ldccjppVXyhUmqm7kEUDI8rYT72nvgqyROoYrQcWY7ijWxtA_ITY22UiFleFf0bWAIjC0OVgj430kSDxyt6B56GUa_rCvP-6dEDTdDeg8MJQd3mjywBh5QyEt1q97uEuvUZRMCEX-lV7GMWH6J5lcBZBbVxeAO2G4fALWjAwnOnzw0x4dHvVCtGJnBQDP9kPOuN7jKTBQYV6Q8ckrOb");'></div>
+</div>
+<div class="aspect-square bg-gray-200 dark:bg-gray-800 cursor-pointer relative group">
+<div class="w-full h-full bg-center bg-cover" data-alt="Stack of old books" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCwLf0GrYfWbDMtudizjg_B-VKZ1YrDl_y2jrpq9bHGRSehxaLK8Re0DdzyoVCbgn8M-xnrkFsXkLqnERuofRs_iXwzC4kIVBmEHvh6VG1-SlKOXG4ozUJ8r9SBZMrefhfNo88nvClb64Bl12Zap3DUJ68KFKhD1iZm6Eygh_b2Fj94gImIUyrJTlxxFuz06AtBmQiyXVyXEC63qYdGThhNpMRvHtp9z0vrCnzBoBjSgYVFZwP_ZsSHA8LsRSBzjhHNYm4ngGb9C7fR");'></div>
+</div>
+<div class="aspect-square bg-gray-200 dark:bg-gray-800 cursor-pointer relative group">
+<div class="w-full h-full bg-center bg-cover" data-alt="Fresh fruit salad bowl" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBDD7LlVt21xaGsqD8oO--AVunmXyuLbKVGnpY6_an7muiOlzXINnvAULZfTLjunnzm6_GUYMQf_QJ2aTaWrxyci-AlOpuxvlgnoGeb8oNhpkA_xA8AzUeAt4eFPkL3_-5BgAyIR5UF8_Pv_CVI28pf8jvvO14c7mXz3ZZ7Cy4K43Gx47Bbyp8Fj7HDSQLtjXpB78dz-8spFPSSMi8YD7kDUx8GoGlOfa5aqLzsUa9Kip1P2ZmyHPEzP12gM5jqP4J6PjDReSkQrfQB");'></div>
+</div>
+<div class="aspect-square bg-gray-200 dark:bg-gray-800 cursor-pointer relative group">
+<div class="w-full h-full bg-center bg-cover" data-alt="Black and white spiral staircase" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAHgru5xbqVVI_iWoMGgfMbcBFf4xCKnkvvcdqc7A03jV1wDofJqQDS4mMnuyrEz3Phe0Co1gVzFql50iSg_0I8QnFG1qDx2CneV_1xbuIcF-QVBMY-hmMzgguiAMKxRTktiv2OfRnUsn-Ccm1cbW98BTQmEq8cgQJtzVCNxDYUXL0dqe5fvUqR7PazSYSgBDt2pU5b6mRmpAALmFgOulhGgsiKa7hD-P5t8_6VbW4BIwKGyWWxQlbc_SDrOmg1SzHysxwTGinraQlU");'></div>
+</div>
+</div>
+</div>
+<!-- Bottom Mode Selector (Wheel Picker) -->
+<div class="absolute bottom-0 w-full bg-white/95 dark:bg-[#101622]/95 backdrop-blur-md border-t border-gray-100 dark:border-gray-800 pb-safe z-30">
+<div class="flex items-center justify-center py-4 relative">
+<!-- Selection Highlight Indicator (Subtle) -->
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<div class="w-20 h-8 bg-gray-100 dark:bg-gray-800 rounded-lg -z-10 opacity-50"></div>
+</div>
+<div class="flex items-center justify-center gap-6 overflow-hidden w-full px-8">
+<p class="text-gray-400 dark:text-gray-500 text-sm font-bold leading-normal tracking-[0.05em] cursor-pointer transition-colors hover:text-gray-600">
+                        STORY
+                    </p>
+<p class="text-[#111318] dark:text-white text-base font-black leading-normal tracking-[0.05em] cursor-pointer">
+                        PUBLICAR
+                    </p>
+<p class="text-gray-400 dark:text-gray-500 text-sm font-bold leading-normal tracking-[0.05em] cursor-pointer transition-colors hover:text-gray-600">
+                        REELS
+                    </p>
+<p class="text-gray-400 dark:text-gray-500 text-sm font-bold leading-normal tracking-[0.05em] cursor-pointer transition-colors hover:text-gray-600">
+                        LIVE
+                    </p>
+</div>
+</div>
+<!-- Safe area spacer for iOS Home indicator -->
+<div class="h-4 w-full"></div>
+</div>
+</div>
+</body></html>
